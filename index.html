@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo: Banner de Cookies</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Banner de cookies -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <h2>🍪 Este sitio web utiliza cookies</h2>
+            <p>Utilizamos cookies propias y de terceros para mejorar tu experiencia, mostrarte contenido personalizado y analizar nuestro tráfico.</p>
+            
+            <div class="cookie-options">
+                <div class="cookie-option">
+                    <label class="cookie-label">
+                        <input type="checkbox" id="necessary-cookies" checked disabled>
+                        <span class="checkmark"></span>
+                        <strong>Necesarias (siempre activas)</strong>
+                    </label>
+                    <p class="cookie-desc">Permiten la navegación básica y funciones esenciales.</p>
+                </div>
+
+                <div class="cookie-option">
+                    <label class="cookie-label">
+                        <input type="checkbox" id="analytics-cookies">
+                        <span class="checkmark"></span>
+                        <strong>Analíticas</strong>
+                    </label>
+                    <p class="cookie-desc">Nos ayudan a entender cómo interactúas con el sitio.</p>
+                </div>
+
+                <div class="cookie-option">
+                    <label class="cookie-label">
+                        <input type="checkbox" id="marketing-cookies">
+                        <span class="checkmark"></span>
+                        <strong>Publicidad / Marketing</strong>
+                    </label>
+                    <p class="cookie-desc">Utilizadas para mostrarte anuncios relevantes.</p>
+                </div>
+            </div>
+
+            <div class="cookie-buttons">
+                <button class="btn btn-secondary" id="reject-all">Rechazar todas</button>
+                <button class="btn btn-secondary" id="accept-selected">Aceptar seleccionadas</button>
+                <button class="btn btn-primary" id="accept-all">Aceptar todas</button>
+            </div>
+            
+            <div class="cookie-footer">
+                <a href="#" id="show-details">Ver detalles</a> | 
+                <a href="#">Política de cookies</a> | 
+                <a href="#">Aviso legal</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido principal de la página (inicialmente oculto detrás del banner) -->
+    <div class="main-content" id="main-content">
+        <header>
+            <h1>Bienvenido a mi sitio web</h1>
+            <p>Este contenido está protegido por el banner de cookies</p>
+        </header>
+        
+        <main>
+            <section class="info-card">
+                <h3>🔍 ¿Qué estamos viendo?</h3>
+                <p>Este es un ejemplo didáctico de un banner de cookies RGPD compliant.</p>
+            </section>
+            
+            <section class="info-card">
+                <h3>📊 Estado de las cookies</h3>
+                <div id="cookie-status">
+                    <p>Preferencias no guardadas</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Panel de información para desarrollo -->
+    <div class="dev-panel">
+        <h4>🔧 Panel de desarrollo</h4>
+        <p>Abre la consola (F12) para ver los eventos en tiempo real</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
